@@ -24,7 +24,7 @@ function HomepageHeader() {
           </Link>
         </div>
         {/* Robot Image with subtle animation */}
-        <img src="img/humanoid-robot1.png" alt="Humanoid Robot" className={styles.heroRobot} />
+        <img src="img/pic1.png" alt="Humanoid Robot" className={styles.heroRobot} />
       </div>
     </header>
   );

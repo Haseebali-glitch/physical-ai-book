@@ -76,7 +76,7 @@ const config: Config = {
       logo: {
         alt: 'Animated Humanoid AI Logo',
         // Animated GIF logo path (static/img/ folder se)
-        src: 'img/digitalization.gif', 
+        src: 'img/pic22.jpg', 
         srcDark: 'img/digitalization.gif',
       },
       items: [ // <-- Yeh items array ab sahi jagah par hai
