@@ -169,13 +169,13 @@ const config: Config = {
 
 module.exports = {
   title: 'Physical AI Book',
-  url: 'https://Haseebali-glitch.github.io',
-  baseUrl: '/physical-ai-book/',
+  url: 'https://humanoid-robotic-sigma.vercel.app', // optional
+  baseUrl: '/', // ← change this to root for Vercel
   projectName: 'physical-ai-book',
   organizationName: 'Haseebali-glitch',
-  deploymentBranch: 'gh-pages',
   trailingSlash: false,
   // ... baaki config
 };
+
 
 export default config;
