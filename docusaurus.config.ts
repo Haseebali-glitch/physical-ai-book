@@ -167,4 +167,15 @@ const config: Config = {
   } satisfies Preset.ThemeConfig, // <-- ThemeConfig yahan sahi tareeqe se khatam
 };
 
+module.exports = {
+  title: 'Physical AI Book',
+  url: 'https://Haseebali-glitch.github.io',
+  baseUrl: '/physical-ai-book/',
+  projectName: 'physical-ai-book',
+  organizationName: 'Haseebali-glitch',
+  deploymentBranch: 'gh-pages',
+  trailingSlash: false,
+  // ... baaki config
+};
+
 export default config;
